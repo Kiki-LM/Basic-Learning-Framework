@@ -1,0 +1,4 @@
+
+# Ignore all generated files/folders under units/, keep only the empty directory placeholder
+/units/*
+!/units/.gitkeep
